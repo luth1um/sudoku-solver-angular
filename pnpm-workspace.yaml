@@ -4,9 +4,9 @@ allowBuilds:
   esbuild: true
   lmdb: true
   msgpackr-extract: true
+minimumReleaseAge: 10080 # 7 days in minutes
 minimumReleaseAgeExclude:
-  - fast-sudoku-solver@4.0.0
+  - fast-sudoku-solver
 minimumReleaseAgeExcludePrune: true
-minimumReleaseAgeStrict: true
 update:
   githubActions: true
